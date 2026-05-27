@@ -1,0 +1,17 @@
+# SVG page assets — versioned by folder, safe to cache aggressively.
+/V0_5_min/*
+  Cache-Control: public, max-age=31536000, immutable
+  Content-Type: image/svg+xml
+
+# HTML — short cache, revalidate so content updates are visible quickly.
+/
+  Cache-Control: public, max-age=300, must-revalidate
+
+/index.html
+  Cache-Control: public, max-age=300, must-revalidate
+
+# Security baseline.
+/*
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Content-Type-Options: nosniff
+  Permissions-Policy: interest-cohort=()
